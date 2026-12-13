@@ -1,0 +1,496 @@
+{
+  "server": {
+    "name": "Myya",
+    "icon": "assets/icon.png"
+  },
+  "bot": {
+    "name": "Myya"
+  },
+  "cmdChannel": {
+    "name": "🔐│my-cmd",
+    "allowedRoles": [
+      "Owner"
+    ],
+    "prefix": "!",
+    "category": "🔒 ┃ QUẢN TRỊ"
+  },
+  "roles": [
+    {
+      "name": "Owner",
+      "color": "#3b82f6",
+      "hoist": true,
+      "permissions": [
+        "Administrator"
+      ]
+    },
+    {
+      "name": "Myya",
+      "botRole": true,
+      "color": "#ff8fab",
+      "hoist": true
+    },
+    {
+      "name": "Quản trị viên",
+      "color": "#ef4444",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "CreateInstantInvite",
+        "KickMembers",
+        "BanMembers",
+        "ManageChannels",
+        "AddReactions",
+        "ViewAuditLog",
+        "PrioritySpeaker",
+        "Stream",
+        "ViewChannel",
+        "SendMessages",
+        "SendTTSMessages",
+        "ManageMessages",
+        "EmbedLinks",
+        "AttachFiles",
+        "ReadMessageHistory",
+        "MentionEveryone",
+        "UseExternalEmojis",
+        "ViewGuildInsights",
+        "Connect",
+        "Speak",
+        "MuteMembers",
+        "DeafenMembers",
+        "MoveMembers",
+        "UseVAD",
+        "ChangeNickname",
+        "ManageNicknames",
+        "ManageRoles",
+        "ManageWebhooks",
+        "ManageEmojisAndStickers",
+        "UseApplicationCommands",
+        "RequestToSpeak",
+        "ManageEvents",
+        "ManageThreads",
+        "CreatePublicThreads",
+        "CreatePrivateThreads",
+        "UseExternalStickers",
+        "SendMessagesInThreads",
+        "UseEmbeddedActivities",
+        "ModerateMembers",
+        "ViewCreatorMonetizationAnalytics",
+        "UseSoundboard",
+        "CreateGuildExpressions",
+        "CreateEvents",
+        "UseExternalSounds",
+        "SendVoiceMessages",
+        "SetVoiceChannelStatus",
+        "SendPolls",
+        "UseExternalApps",
+        "PinMessages",
+        "BypassSlowmode"
+      ]
+    },
+    {
+      "name": "Dev",
+      "color": "#14b8a6",
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "Nhà Lữ Hành",
+      "color": "#f0c05a"
+    },
+    {
+      "name": "Nhà Khai Phá",
+      "color": "#c084fc"
+    },
+    {
+      "name": "Người Kết Nối",
+      "color": "#fb7185"
+    },
+    {
+      "name": "Kẻ Lạc Lối",
+      "color": "#67e8f9"
+    },
+    {
+      "name": "Player",
+      "color": "#86efac"
+    },
+    {
+      "name": "Genshin Impact",
+      "color": "#3b9ad9"
+    },
+    {
+      "name": "Honkai Star Rail",
+      "color": "#6d5bd0"
+    },
+    {
+      "name": "Zenless Zone Zero",
+      "color": "#ff9f43"
+    },
+    {
+      "name": "Wuthering Waves",
+      "color": "#2dd4bf"
+    },
+    {
+      "name": "Minecraft",
+      "color": "#4ade80"
+    },
+    {
+      "name": "Member",
+      "color": "#9ca3af"
+    }
+  ],
+  "categories": [
+    {
+      "name": "📌 ┃ THÔNG TIN",
+      "readOnly": true,
+      "writableBy": [
+        "Owner",
+        "Quản trị viên"
+      ],
+      "channels": [
+        {
+          "name": "👋│welcome",
+          "type": "text",
+          "topic": "Chào mừng thành viên mới"
+        },
+        {
+          "name": "✨│thiết-lập",
+          "type": "text",
+          "topic": "Chọn game, thân phận để nhận role"
+        },
+        {
+          "name": "📢│thông-báo",
+          "type": "announcement",
+          "topic": "Thông báo của server"
+        },
+        {
+          "name": "🎁│give-away",
+          "type": "text",
+          "topic": "Sự kiện tặng quà"
+        }
+      ]
+    },
+    {
+      "name": "💬 ┃ TRÒ CHUYỆN",
+      "channels": [
+        {
+          "name": "💬│chat-tổng",
+          "type": "text",
+          "topic": "Trò chuyện chung"
+        },
+        {
+          "name": "🆘│hỗ-trợ",
+          "type": "text",
+          "topic": "Cần giúp đỡ? Hỏi ở đây"
+        }
+      ]
+    },
+    {
+      "name": "🎮 ┃ GAME",
+      "channels": [
+        {
+          "name": "🍃│chat-genshin-impact",
+          "type": "text"
+        },
+        {
+          "name": "🚂│chat-hsr",
+          "type": "text"
+        },
+        {
+          "name": "📺│chat-zzz",
+          "type": "text"
+        },
+        {
+          "name": "🌊│chat-wuwa",
+          "type": "text"
+        },
+        {
+          "name": "🧱│chat-minecraft",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "🔊 ┃ KÊNH THOẠI",
+      "channels": [
+        {
+          "name": "🎮 Chơi Game",
+          "type": "voice"
+        },
+        {
+          "name": "💬 Nói chuyện & Làm việc",
+          "type": "voice"
+        },
+        {
+          "name": "💤 AFK",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": "🔒 ┃ QUẢN TRỊ",
+      "visibleTo": [
+        "Owner",
+        "Quản trị viên"
+      ],
+      "channels": [
+        {
+          "name": "🛠️│admin-chat",
+          "type": "text",
+          "topic": "Trao đổi nội bộ Owner & Quản trị viên"
+        }
+      ]
+    }
+  ],
+  "emojis": [
+    {
+      "name": "emoji_1",
+      "file": "assets/emojis/emoji_1.png"
+    },
+    {
+      "name": "emoji_2",
+      "file": "assets/emojis/emoji_2.png"
+    },
+    {
+      "name": "emoji_3",
+      "file": "assets/emojis/emoji_3.png"
+    },
+    {
+      "name": "emoji_4",
+      "file": "assets/emojis/emoji_4.png"
+    },
+    {
+      "name": "emoji_5",
+      "file": "assets/emojis/emoji_5.png"
+    },
+    {
+      "name": "emoji_6",
+      "file": "assets/emojis/emoji_6.png"
+    },
+    {
+      "name": "emoji_7",
+      "file": "assets/emojis/emoji_7.png"
+    },
+    {
+      "name": "emoji_8",
+      "file": "assets/emojis/emoji_8.png"
+    },
+    {
+      "name": "emoji_9",
+      "file": "assets/emojis/emoji_9.png"
+    },
+    {
+      "name": "emoji_10",
+      "file": "assets/emojis/emoji_10.png"
+    },
+    {
+      "name": "emoji_11",
+      "file": "assets/emojis/emoji_11.png"
+    },
+    {
+      "name": "emoji_12",
+      "file": "assets/emojis/emoji_12.png"
+    },
+    {
+      "name": "emoji_13",
+      "file": "assets/emojis/emoji_13.png"
+    },
+    {
+      "name": "emoji_14",
+      "file": "assets/emojis/emoji_14.png"
+    },
+    {
+      "name": "emoji_15",
+      "file": "assets/emojis/emoji_15.png"
+    },
+    {
+      "name": "emoji_16",
+      "file": "assets/emojis/emoji_16.png"
+    },
+    {
+      "name": "emoji_17",
+      "file": "assets/emojis/emoji_17.png"
+    },
+    {
+      "name": "emoji_18",
+      "file": "assets/emojis/emoji_18.png"
+    },
+    {
+      "name": "emoji_19",
+      "file": "assets/emojis/emoji_19.png"
+    },
+    {
+      "name": "emoji_20",
+      "file": "assets/emojis/emoji_20.png"
+    },
+    {
+      "name": "emoji_21",
+      "file": "assets/emojis/emoji_21.png"
+    },
+    {
+      "name": "emoji_22",
+      "file": "assets/emojis/emoji_22.png"
+    },
+    {
+      "name": "emoji_23",
+      "file": "assets/emojis/emoji_23.png"
+    },
+    {
+      "name": "emoji_24",
+      "file": "assets/emojis/emoji_24.png"
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Ehe Te Nandayo",
+      "file": "assets/sounds/ehe-te-nandayo.mp3",
+      "emoji": "🤪",
+      "volume": 1
+    },
+    {
+      "name": "ZzZ",
+      "file": "assets/sounds/zzz.mp3",
+      "emoji": "😴",
+      "volume": 1
+    },
+    {
+      "name": "Ara Ara",
+      "file": "assets/sounds/ara-ara-girl.mp3",
+      "emoji": "😏",
+      "volume": 1
+    },
+    {
+      "name": "Fahhh",
+      "file": "assets/sounds/fahhh.mp3",
+      "emoji": "🗿",
+      "volume": 1
+    },
+    {
+      "name": "Kuru Kuru",
+      "file": "assets/sounds/kuru-kuru.mp3",
+      "emoji": "🌀",
+      "volume": 1
+    },
+    {
+      "name": "Minecraft Eating",
+      "file": "assets/sounds/minecraft-eating.mp3",
+      "emoji": "🍖",
+      "volume": 1
+    }
+  ],
+  "welcome": {
+    "enabled": true,
+    "channel": "welcome",
+    "autoRoles": [
+      "Member"
+    ],
+    "content": "{user}",
+    "title": "",
+    "description": "Chào mừng {user} đến với Myya\nVui lòng thiết lập thông tin để nhận role tại {#thiết-lập}",
+    "color": "#3b82f6",
+    "image": "",
+    "footer": "",
+    "dm": {
+      "enabled": false,
+      "message": ""
+    }
+  },
+  "rolePanels": [
+    {
+      "id": "games",
+      "channel": "thiết-lập",
+      "type": "buttons",
+      "title": "🎮 Bạn chơi game nào?",
+      "description": "Bấm nút để nhận role game bạn chơi (chọn được nhiều game). Bấm lại để bỏ.",
+      "color": "#4f8ef7",
+      "options": [
+        {
+          "label": "Genshin Impact",
+          "emoji": "🍃",
+          "style": "Primary",
+          "role": "Genshin Impact"
+        },
+        {
+          "label": "Honkai Star Rail",
+          "emoji": "🚂",
+          "style": "Primary",
+          "role": "Honkai Star Rail"
+        },
+        {
+          "label": "Zenless Zone Zero",
+          "emoji": "📺",
+          "style": "Primary",
+          "role": "Zenless Zone Zero"
+        },
+        {
+          "label": "Wuthering Waves",
+          "emoji": "🌊",
+          "style": "Primary",
+          "role": "Wuthering Waves"
+        },
+        {
+          "label": "Minecraft",
+          "emoji": "🧱",
+          "style": "Primary",
+          "role": "Minecraft"
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "channel": "thiết-lập",
+      "type": "buttons",
+      "exclusive": true,
+      "title": "🧭 Thân phận của bạn",
+      "description": "Chọn **một** thân phận. Chọn cái khác sẽ tự đổi, bấm lại để bỏ.",
+      "color": "#c084fc",
+      "options": [
+        {
+          "label": "Nhà Lữ Hành",
+          "emoji": "🧭",
+          "style": "Secondary",
+          "role": "Nhà Lữ Hành"
+        },
+        {
+          "label": "Nhà Khai Phá",
+          "emoji": "🌠",
+          "style": "Secondary",
+          "role": "Nhà Khai Phá"
+        },
+        {
+          "label": "Người Kết Nối",
+          "emoji": "📡",
+          "style": "Secondary",
+          "role": "Người Kết Nối"
+        },
+        {
+          "label": "Kẻ Lạc Lối",
+          "emoji": "🌙",
+          "style": "Secondary",
+          "role": "Kẻ Lạc Lối"
+        },
+        {
+          "label": "Player",
+          "emoji": "🎮",
+          "style": "Secondary",
+          "role": "Player"
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "channel": "thiết-lập",
+      "type": "buttons",
+      "title": "💻 Bạn là Developer?",
+      "description": "Nếu bạn làm lập trình / phát triển phần mềm, bấm để nhận role Dev. Bấm lại để bỏ.",
+      "color": "#14b8a6",
+      "options": [
+        {
+          "label": "Tôi là Developer",
+          "emoji": "💻",
+          "style": "Success",
+          "role": "Dev"
+        }
+      ]
+    }
+  ]
+}
