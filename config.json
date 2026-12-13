@@ -337,43 +337,111 @@
     {
       "name": "emoji_24",
       "file": "assets/emojis/emoji_24.png"
+    },
+    {
+      "name": "ic_genshin",
+      "file": "assets/emojis/ic_genshin.png"
+    },
+    {
+      "name": "ic_hsr",
+      "file": "assets/emojis/ic_hsr.png"
+    },
+    {
+      "name": "ic_zzz",
+      "file": "assets/emojis/ic_zzz.png"
+    },
+    {
+      "name": "ic_wuwa",
+      "file": "assets/emojis/ic_wuwa.png"
+    },
+    {
+      "name": "ic_minecraft",
+      "file": "assets/emojis/ic_minecraft.png"
+    },
+    {
+      "name": "ic_luhanh",
+      "file": "assets/emojis/ic_luhanh.png"
+    },
+    {
+      "name": "ic_khaipha",
+      "file": "assets/emojis/ic_khaipha.png"
+    },
+    {
+      "name": "ic_ketnoi",
+      "file": "assets/emojis/ic_ketnoi.png"
+    },
+    {
+      "name": "ic_lacloi",
+      "file": "assets/emojis/ic_lacloi.png"
+    },
+    {
+      "name": "ic_player",
+      "file": "assets/emojis/ic_player.png"
+    },
+    {
+      "name": "ic_dev",
+      "file": "assets/emojis/ic_dev.png"
+    },
+    {
+      "name": "sound_ehe",
+      "file": "assets/emojis/sound_ehe.png"
+    },
+    {
+      "name": "sound_zzz",
+      "file": "assets/emojis/sound_zzz.png"
+    },
+    {
+      "name": "sound_ara",
+      "file": "assets/emojis/sound_ara.png"
+    },
+    {
+      "name": "sound_fahhh",
+      "file": "assets/emojis/sound_fahhh.png"
+    },
+    {
+      "name": "sound_kuru",
+      "file": "assets/emojis/sound_kuru.png"
+    },
+    {
+      "name": "sound_mc",
+      "file": "assets/emojis/sound_mc.png"
     }
   ],
   "sounds": [
     {
       "name": "Ehe Te Nandayo",
       "file": "assets/sounds/ehe-te-nandayo.mp3",
-      "emoji": "🤪",
+      "emoji": "sound_ehe",
       "volume": 1
     },
     {
       "name": "ZzZ",
       "file": "assets/sounds/zzz.mp3",
-      "emoji": "😴",
+      "emoji": "sound_zzz",
       "volume": 1
     },
     {
       "name": "Ara Ara",
       "file": "assets/sounds/ara-ara-girl.mp3",
-      "emoji": "😏",
+      "emoji": "sound_ara",
       "volume": 1
     },
     {
       "name": "Fahhh",
       "file": "assets/sounds/fahhh.mp3",
-      "emoji": "🗿",
+      "emoji": "sound_fahhh",
       "volume": 1
     },
     {
       "name": "Kuru Kuru",
       "file": "assets/sounds/kuru-kuru.mp3",
-      "emoji": "🌀",
+      "emoji": "sound_kuru",
       "volume": 1
     },
     {
       "name": "Minecraft Eating",
       "file": "assets/sounds/minecraft-eating.mp3",
-      "emoji": "🍖",
+      "emoji": "sound_mc",
       "volume": 1
     }
   ],
@@ -405,31 +473,31 @@
       "options": [
         {
           "label": "Genshin Impact",
-          "emoji": "🍃",
+          "emoji": "ic_genshin",
           "style": "Primary",
           "role": "Genshin Impact"
         },
         {
           "label": "Honkai Star Rail",
-          "emoji": "🚂",
+          "emoji": "ic_hsr",
           "style": "Primary",
           "role": "Honkai Star Rail"
         },
         {
           "label": "Zenless Zone Zero",
-          "emoji": "📺",
+          "emoji": "ic_zzz",
           "style": "Primary",
           "role": "Zenless Zone Zero"
         },
         {
           "label": "Wuthering Waves",
-          "emoji": "🌊",
+          "emoji": "ic_wuwa",
           "style": "Primary",
           "role": "Wuthering Waves"
         },
         {
           "label": "Minecraft",
-          "emoji": "🧱",
+          "emoji": "ic_minecraft",
           "style": "Primary",
           "role": "Minecraft"
         }
@@ -446,31 +514,31 @@
       "options": [
         {
           "label": "Nhà Lữ Hành",
-          "emoji": "🧭",
+          "emoji": "ic_luhanh",
           "style": "Secondary",
           "role": "Nhà Lữ Hành"
         },
         {
           "label": "Nhà Khai Phá",
-          "emoji": "🌠",
+          "emoji": "ic_khaipha",
           "style": "Secondary",
           "role": "Nhà Khai Phá"
         },
         {
           "label": "Người Kết Nối",
-          "emoji": "📡",
+          "emoji": "ic_ketnoi",
           "style": "Secondary",
           "role": "Người Kết Nối"
         },
         {
           "label": "Kẻ Lạc Lối",
-          "emoji": "🌙",
+          "emoji": "ic_lacloi",
           "style": "Secondary",
           "role": "Kẻ Lạc Lối"
         },
         {
           "label": "Player",
-          "emoji": "🎮",
+          "emoji": "ic_player",
           "style": "Secondary",
           "role": "Player"
         }
@@ -486,7 +554,7 @@
       "options": [
         {
           "label": "Tôi là Developer",
-          "emoji": "💻",
+          "emoji": "ic_dev",
           "style": "Success",
           "role": "Dev"
         }
